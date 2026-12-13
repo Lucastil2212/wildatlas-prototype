@@ -142,7 +142,7 @@ a {
 }
 
 @media (max-width: 720px) {
-  .nav-links a:not(.nav-cta) {
+  .nav-links a:not(.nav-cta):not(.nav-atlas) {
     display: none;
   }
 }
