@@ -25,6 +25,7 @@
       <button class="search-trigger" id="searchTrigger" aria-haspopup="dialog" aria-controls="searchOverlay">
         <span class="search-icon" aria-hidden="true"></span>
         <span class="search-placeholder">Search any place, habitat, or animal</span>
+        <span class="search-placeholder-short">Search</span>
         <kbd><span class="desktop-key">⌘</span>K</kbd>
       </button>
 
@@ -96,28 +97,30 @@
           <img id="placeImage" src="assets/biome-rainforest.jpg" alt="Stylized tropical rainforest habitat" />
           <span class="image-badge" id="placeImageBadge">CURATED JOURNEY</span>
         </div>
-        <div class="place-content" id="placeContent">
-          <div class="place-kicker">
-            <span class="biome-dot" id="biomeDot"></span>
-            <span id="placeBiome">Tropical rainforest</span>
-            <span>•</span>
-            <span id="placeCoords">3.47° S, 62.22° W</span>
-          </div>
-          <div class="place-title-row">
-            <div>
-              <h2 id="placeName">Amazon Rainforest</h2>
-              <p id="placeRegion">Amazonas, Brazil</p>
+        <div class="place-body">
+          <div class="place-content" id="placeContent">
+            <div class="place-kicker">
+              <span class="biome-dot" id="biomeDot"></span>
+              <span id="placeBiome">Tropical rainforest</span>
+              <span class="kicker-sep" aria-hidden="true">•</span>
+              <span id="placeCoords">3.47° S, 62.22° W</span>
             </div>
-            <button class="round-save" id="savePlaceButton" aria-label="Save location to field journal">＋</button>
+            <div class="place-title-row">
+              <div class="place-title-copy">
+                <h2 id="placeName">Amazon Rainforest</h2>
+                <p id="placeRegion">Amazonas, Brazil</p>
+              </div>
+              <button class="round-save" id="savePlaceButton" aria-label="Save location to field journal">＋</button>
+            </div>
+            <p class="place-summary" id="placeSummary">A layered world where rivers flood into forests and thousands of species share the same vertical city of leaves.</p>
+            <div class="place-weather" id="placeWeather" aria-live="polite">
+              <span class="weather-loading">Loading local weather…</span>
+            </div>
+            <div class="place-acoustic" id="placeAcoustic" aria-live="polite">
+              <span class="acoustic-loading">Resolving local soundscape…</span>
+            </div>
+            <div class="place-stats" id="placeStats"></div>
           </div>
-          <p class="place-summary" id="placeSummary">A layered world where rivers flood into forests and thousands of species share the same vertical city of leaves.</p>
-          <div class="place-weather" id="placeWeather" aria-live="polite">
-            <span class="weather-loading">Loading local weather…</span>
-          </div>
-          <div class="place-acoustic" id="placeAcoustic" aria-live="polite">
-            <span class="acoustic-loading">Resolving local soundscape…</span>
-          </div>
-          <div class="place-stats" id="placeStats"></div>
           <div class="place-actions">
             <button class="primary-button compact" id="openGuideButton">Open field guide <span aria-hidden="true">→</span></button>
             <button class="listen-button" id="listenPlaceButton" type="button">Listen</button>
